@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Продуктовая аналитика – Поток · демо-концепт</title>
+  <meta name="description" content="Продуктовая аналитика «Потока» (демо-концепт): конструктор воронки, когорты удержания и маршруты пользователей до оплаты.">
+  <meta name="theme-color" content="#F6F7F9">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/onest-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/onest-cyrillic-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/sections.css">
+  <link rel="stylesheet" href="../assets/css/pricing.css">
+  <link rel="stylesheet" href="../assets/css/product.css">
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/product.js" defer></script>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="demo-bar" role="note">
+    <div class="demo-bar__inner">
+      <span class="demo-bar__dot" aria-hidden="true"></span>
+      <span><strong>Демо-концепт.</strong> «Поток» – вымышленный сервис, а цифры, кейсы и тарифы придуманы для портфолио. Форма ничего не отправляет.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="brand" href="../index.html" aria-label="Поток – на главную">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#0B0F17"/>
+            <path d="M5 10.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M5 16c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+            <path d="M5 21.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#C9F26B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>Поток</span>
+          <span class="brand__tag">demo</span>
+        </a>
+
+        <ul class="nav__menu" id="site-menu">
+          <li class="nav__item has-dropdown">
+            <button class="nav__link nav__drop-btn" type="button" aria-expanded="false" aria-controls="product-menu">
+              Продукт
+              <svg class="nav__chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="dropdown" id="product-menu">
+              <a class="dropdown__item" href="product-analytics.html" aria-current="page">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16l-6 7.5V19l-4 1.5v-8L4 5z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div><strong>Продуктовая аналитика</strong><span>Воронки, когорты и путь пользователя</span></div>
+              </a>
+              <a class="dropdown__item" href="marketing-analytics.html">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10v4l3 .6V9.4L4 10zM7 9.4l10-4.4v14l-10-4.4M17.5 9.5a3.5 3.5 0 010 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div><strong>Маркетинговая аналитика</strong><span>Каналы, атрибуция, CAC и LTV</span></div>
+              </a>
+              <a class="dropdown__item" href="alerts.html">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 13h4l2.5-7 4 12 2.5-5H21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div><strong>Алерты и аномалии</strong><span>Правила, пороги и уведомления без шума</span></div>
+              </a>
+              <a class="dropdown__item" href="dashboards.html">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="3.5" width="7" height="4.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="11" width="7" height="9.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.7"/></svg></span>
+                <div><strong>Дашборды и отчёты</strong><span>Шаблоны под роль и рассылки по расписанию</span></div>
+              </a>
+            </div>
+          </li>
+          <li class="nav__item"><a class="nav__link" href="../index.html#how">Как это работает</a></li>
+          <li class="nav__item"><a class="nav__link" href="../pricing.html">Тарифы</a></li>
+          <li class="nav__menu-cta">
+            <a class="btn btn--primary" href="#lead">Запросить демо</a>
+            <a class="btn btn--secondary" href="../index.html">На главную</a>
+            <p>Ответим в течение рабочего дня. Это демо – заявка никуда не уходит.</p>
+          </li>
+        </ul>
+
+        <div class="nav__right">
+          <a class="btn btn--primary" href="#lead">Запросить демо</a>
+        </div>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+          <span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ ГЕРОЙ ============ -->
+    <section class="p-hero" aria-labelledby="pa-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Хлебные крошки">
+          <a href="../index.html">Главная</a><i aria-hidden="true">/</i><span>Продукт</span><i aria-hidden="true">/</i><span aria-current="page">Продуктовая аналитика</span>
+        </nav>
+
+        <div class="p-hero__grid">
+          <div class="p-hero__copy">
+            <span class="p-tag"><i></i>Продуктовая аналитика</span>
+            <h1 class="p-hero__title" id="pa-title">Где именно <span class="accent">уходит</span> выручка</h1>
+            <p class="p-hero__lead">Соберите воронку из своих событий – от визита до оплаты. «Поток» покажет конверсию каждого шага, найдёт узкое место и подскажет, сколько денег оно забирает.</p>
+            <div class="actions">
+              <a class="btn btn--primary btn--lg" href="#lead">Запросить демо
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--secondary btn--lg" href="../pricing.html">Посмотреть тарифы</a>
+            </div>
+            <ul class="p-hero__points">
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Воронка за 5 минут:</strong> готовые шаги и подсказки по событиям</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Когорты удержания:</strong> видно, когда пользователи возвращаются</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Маршруты до оплаты:</strong> какие пути ведут к деньгам, а какие – к уходу</span></li>
+            </ul>
+          </div>
+
+          <div class="p-hero__visual">
+            <div class="app app--plain p-app" role="group" aria-label="Демо-интерфейс: воронка оплаты за 30 дней">
+              <div class="pa-toolbar">
+                <div class="app__title"><span class="app__title-dot"></span>Воронка оплаты <span class="app__muted">/ Околица</span></div>
+                <span class="pa-toolbar__note">30 дней · demo</span>
+              </div>
+              <div class="app__body">
+                <div class="pa-funnel">
+                  <div class="pa-row">
+                    <div class="pa-row__step"><b>1</b><span><strong>Визит на сайт</strong><em>session_start</em></span></div>
+                    <div class="pa-row__track"><i style="--w:100%;--o:1"></i></div>
+                    <span class="pa-row__count">41 280</span>
+                    <span class="pa-row__conv">100%</span>
+                    <span class="pa-row__drop is-start">–</span>
+                  </div>
+                  <div class="pa-row">
+                    <div class="pa-row__step"><b>2</b><span><strong>Регистрация</strong><em>signup_done</em></span></div>
+                    <div class="pa-row__track"><i style="--w:24%;--o:.9"></i></div>
+                    <span class="pa-row__count">9 860</span>
+                    <span class="pa-row__conv">23,9%</span>
+                    <span class="pa-row__drop">−76,1%</span>
+                  </div>
+                  <div class="pa-row">
+                    <div class="pa-row__step"><b>3</b><span><strong>Пробный период</strong><em>trial_started</em></span></div>
+                    <div class="pa-row__track"><i style="--w:43%;--o:.78"></i></div>
+                    <span class="pa-row__count">4 210</span>
+                    <span class="pa-row__conv">42,7%</span>
+                    <span class="pa-row__drop">−57,3%</span>
+                  </div>
+                  <div class="pa-row is-weak">
+                    <div class="pa-row__step"><b>4</b><span><strong>Выбор тарифа</strong><em>plan_selected</em></span></div>
+                    <div class="pa-row__track"><i style="--w:33%;--o:.9"></i></div>
+                    <span class="pa-row__count">1 380</span>
+                    <span class="pa-row__conv">32,8%</span>
+                    <span class="pa-row__drop">−67,2%</span>
+                  </div>
+                  <div class="pa-row">
+                    <div class="pa-row__step"><b>5</b><span><strong>Оплата</strong><em>checkout_paid</em></span></div>
+                    <div class="pa-row__track"><i style="--w:73%;--o:.68"></i></div>
+                    <span class="pa-row__count">1 012</span>
+                    <span class="pa-row__conv">73,3%</span>
+                    <span class="pa-row__drop">−26,7%</span>
+                  </div>
+                </div>
+                <div class="pa-insight">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.8l6.4 11.4H1.6L8 1.8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 6.4v3.1M8 11.3v.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  <span><strong>Узкое место – шаг «Выбор тарифа»:</strong> 67% пользователей уходят, сравнивая планы. Чаще всего – с мобильных: там из визита в оплату доходит 1,2% против 4,3% на десктопе.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ПОЛОСА ПРЕИМУЩЕСТВ ============ -->
+    <section class="p-strip" aria-label="Коротко о возможностях">
+      <div class="container">
+        <div class="p-strip__grid">
+          <div class="p-strip__item">
+            <strong>5 шагов из коробки</strong>
+            <span>Визит, регистрация, триал, тариф, оплата – или свои события</span>
+          </div>
+          <div class="p-strip__item">
+            <strong>Узкое место подсвечено</strong>
+            <span>Шаг с провалом конверсии окрашен и объяснён словами</span>
+          </div>
+          <div class="p-strip__item">
+            <strong>Срез по устройству и каналу</strong>
+            <span>Сравните мобайл и десктоп, рекламу и органику</span>
+          </div>
+          <div class="p-strip__item">
+            <strong>Считается за 30 дней</strong>
+            <span>Или за 7, 14, 90 – как удобно команде</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ФИЧА 1: КОНСТРУКТОР ВОРОНКИ ============ -->
+    <section class="p-section p-section--white" aria-labelledby="pa-builder-title">
+      <div class="container">
+        <div class="p-feature">
+          <div class="p-feature__copy reveal">
+            <div class="eyebrow">Конструктор воронки</div>
+            <h2 id="pa-builder-title">Назовите шаги – воронка соберётся сама</h2>
+            <p>Выберите события, которые уже отправляет сайт или приложение. «Поток» выстроит шаги, посчитает конверсию между ними и сам подскажет, где обрыв.</p>
+            <ul class="p-list">
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Шаблоны для e-commerce, SaaS и заявок.</strong> Начните с готовой воронки и замените события на свои.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Свои шаги без аналитика.</strong> Добавьте условие: например, тариф «Команда» или оплата от 10 тыс. ₽.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Сравнение сегментов.</strong> Переключите устройства – и увидите, где теряется больше всего людей.</span></li>
+            </ul>
+          </div>
+
+          <div class="p-feature__visual reveal" style="--reveal-delay:90ms">
+            <div class="ui-card" data-builder>
+              <div class="ui-card__head">
+                <span class="ui-card__title">Конструктор воронки</span>
+                <span class="ui-card__sub">черновик · demo_shop</span>
+              </div>
+              <div class="ui-card__body">
+                <div class="builder">
+                  <div class="builder__step">
+                    <span class="builder__num">1</span>
+                    <div><strong>Визит</strong><code>page_view</code></div>
+                    <span class="builder__count" data-builder-count="visit">41 280</span>
+                  </div>
+                  <div class="builder__step">
+                    <span class="builder__num">2</span>
+                    <div><strong>Регистрация</strong><code>signup_done</code></div>
+                    <span class="builder__count" data-builder-count="signup">9 860</span>
+                  </div>
+                  <div class="builder__step">
+                    <span class="builder__num">3</span>
+                    <div><strong>Пробный период</strong><code>trial_started</code></div>
+                    <span class="builder__count" data-builder-count="trial">4 210</span>
+                  </div>
+                  <div class="builder__step">
+                    <span class="builder__num">4</span>
+                    <div><strong>Выбор тарифа</strong><code>plan_selected</code></div>
+                    <span class="builder__count" data-builder-count="plan">1 380</span>
+                  </div>
+                  <div class="builder__step">
+                    <span class="builder__num">5</span>
+                    <div><strong>Оплата</strong><code>checkout_paid</code></div>
+                    <span class="builder__count" data-builder-count="paid">1 012</span>
+                  </div>
+                  <div class="builder__add"><span>+</span>Добавить шаг из события – например, checkout_started</div>
+                  <div class="builder__compare">
+                    <span data-builder-note>Все устройства: <strong>2,45%</strong> из визита в оплату</span>
+                    <div class="builder__pills" role="group" aria-label="Сегмент устройств" data-builder-seg>
+                      <button class="builder__pill is-active" type="button" data-builder-value="all" aria-pressed="true">Все</button>
+                      <button class="builder__pill" type="button" data-builder-value="mobile" aria-pressed="false">Мобайл</button>
+                      <button class="builder__pill" type="button" data-builder-value="desktop" aria-pressed="false">Десктоп</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ФИЧА 2: КОГОРТЫ ============ -->
+    <section class="p-section" id="cohorts" aria-labelledby="pa-cohort-title">
+      <div class="container">
+        <div class="p-feature p-feature--reverse">
+          <div class="p-feature__copy reveal">
+            <div class="eyebrow">Когорты удержания</div>
+            <h2 id="pa-cohort-title">Видно, возвращаются ли пользователи</h2>
+            <p>Тепловая карта собирает людей в когорты по неделе регистрации и показывает, сколько из них вернулось на 1-й, 2-й и 6-й неделе. Чем темнее синий – тем крепче удержание.</p>
+            <ul class="p-list">
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Когорта за 5 секунд</strong> – без сводных таблиц и ручной склейки выгрузок.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Эффект изменений.</strong> Сравните когорты до и после обновления онбординга – на карте видно, стало ли лучше.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Срез по тарифу и каналу.</strong> Видно, какие сегменты остаются дольше и приносят больше.</span></li>
+            </ul>
+          </div>
+
+          <div class="p-feature__visual reveal" style="--reveal-delay:90ms">
+            <div class="ui-card">
+              <div class="ui-card__head">
+                <span class="ui-card__title">Удержание по неделям</span>
+                <span class="ui-card__sub">когорты · регистрация, %</span>
+              </div>
+              <div class="ui-card__body">
+                <div class="heat-grid heat-grid--lg" role="img" aria-label="Тепловая карта удержания: когорты с июня по октябрь, возврат на 1-й неделе вырос с 52 до 64 процентов">
+                  <span></span><span class="heat-head">0</span><span class="heat-head">1</span><span class="heat-head">2</span><span class="heat-head">3</span><span class="heat-head">4</span><span class="heat-head">5</span><span class="heat-head">6</span><span class="heat-head">7</span>
+
+                  <span class="heat-label">Июн</span>
+                  <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.58)">52</span><span class="heat-cell" style="background:rgba(46,75,255,.51)">44</span><span class="heat-cell" style="background:rgba(46,75,255,.47)">39</span><span class="heat-cell" style="background:rgba(46,75,255,.44)">35</span><span class="heat-cell" style="background:rgba(46,75,255,.42)">33</span><span class="heat-cell" style="background:rgba(46,75,255,.41)">31</span><span class="heat-cell" style="background:rgba(46,75,255,.39)">29</span>
+
+                  <span class="heat-label">Июл</span>
+                  <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.6)">55</span><span class="heat-cell" style="background:rgba(46,75,255,.53)">46</span><span class="heat-cell" style="background:rgba(46,75,255,.49)">41</span><span class="heat-cell" style="background:rgba(46,75,255,.46)">37</span><span class="heat-cell" style="background:rgba(46,75,255,.43)">34</span><span class="heat-cell" style="background:rgba(46,75,255,.42)">32</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+
+                  <span class="heat-label">Авг</span>
+                  <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.62)">58</span><span class="heat-cell" style="background:rgba(46,75,255,.55)">49</span><span class="heat-cell" style="background:rgba(46,75,255,.5)">43</span><span class="heat-cell" style="background:rgba(46,75,255,.47)">39</span><span class="heat-cell" style="background:rgba(46,75,255,.45)">36</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+
+                  <span class="heat-label">Сен</span>
+                  <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.65)">61</span><span class="heat-cell" style="background:rgba(46,75,255,.58)">52</span><span class="heat-cell" style="background:rgba(46,75,255,.53)">46</span><span class="heat-cell" style="background:rgba(46,75,255,.5)">42</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+
+                  <span class="heat-label">Окт</span>
+                  <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.67)">64</span><span class="heat-cell" style="background:rgba(46,75,255,.6)">55</span><span class="heat-cell" style="background:rgba(46,75,255,.55)">49</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+                </div>
+                <div class="cohort-legend">
+                  <span>Октябрьская когорта возвращается на 21% чаще июньской</span>
+                  <span class="cohort-scale" aria-hidden="true">0 <i style="background:rgba(46,75,255,.25)"></i><i style="background:rgba(46,75,255,.55)"></i><i style="background:rgba(46,75,255,.85)"></i> 100</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ФИЧА 3: ПУТЬ ПОЛЬЗОВАТЕЛЯ ============ -->
+    <section class="p-section p-section--white" aria-labelledby="pa-routes-title">
+      <div class="container">
+        <div class="p-feature">
+          <div class="p-feature__copy reveal">
+            <div class="eyebrow">Путь пользователя</div>
+            <h2 id="pa-routes-title">Одни маршруты ведут к оплате, другие – в выход</h2>
+            <p>Сервис собирает касания пользователя в маршруты и показывает, какие из них чаще заканчиваются оплатой, а где люди разворачиваются и уходят.</p>
+            <ul class="p-list">
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Маршруты из событий</strong> – без ручной разметки каждого экрана.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Время до оплаты</strong> – сколько дней проходит от первого визита до чека.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Точки разворота</strong> – шаги, после которых пользователи чаще всего уходят.</span></li>
+            </ul>
+          </div>
+
+          <div class="p-feature__visual reveal" style="--reveal-delay:90ms">
+            <div class="ui-card">
+              <div class="ui-card__head">
+                <span class="ui-card__title">Маршруты до оплаты</span>
+                <span class="ui-card__sub">1 012 оплат · 30 дней</span>
+              </div>
+              <div class="ui-card__body">
+                <div class="routes">
+                  <div class="route">
+                    <div class="route__head"><strong>Поиск → Тариф → Оплата</strong><span class="badge badge--green">+1,2 п.п.</span></div>
+                    <div class="route__bar"><i style="--w:100%"></i></div>
+                    <div class="route__foot"><span>конверсия в оплату</span><strong>6,8%</strong></div>
+                  </div>
+                  <div class="route">
+                    <div class="route__head"><strong>Реклама → Тариф → Оплата</strong><span class="badge badge--green">+0,4 п.п.</span></div>
+                    <div class="route__bar"><i style="--w:64%"></i></div>
+                    <div class="route__foot"><span>конверсия в оплату</span><strong>4,1%</strong></div>
+                  </div>
+                  <div class="route route--weak">
+                    <div class="route__head"><strong>Соцсети → Тариф → Оплата</strong><span class="badge badge--red">−0,8 п.п.</span></div>
+                    <div class="route__bar"><i style="--w:38%"></i></div>
+                    <div class="route__foot"><span>конверсия в оплату</span><strong>1,9%</strong></div>
+                  </div>
+                  <div class="route route--weak">
+                    <div class="route__head"><strong>Реклама → Регистрация → Тариф → Оплата</strong><span class="badge badge--red">−1,4 п.п.</span></div>
+                    <div class="route__bar"><i style="--w:26%"></i></div>
+                    <div class="route__foot"><span>конверсия в оплату</span><strong>1,2%</strong></div>
+                  </div>
+                </div>
+                <div class="routes__note">
+                  <svg viewBox="0 0 16 16" width="15" height="15" fill="none" aria-hidden="true" style="flex:none;margin-top:2px;color:var(--accent)"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M8 7.2v3.4M8 5.1v.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  <span><strong>Два коротких маршрута дают 71% оплат.</strong> Длинный путь с регистрацией до выбора тарифа конвертирует в 5 раз хуже – лишний шаг стоит проверить.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ДРУГИЕ СЦЕНАРИИ ============ -->
+    <section class="product-next" aria-labelledby="next-title">
+      <div class="container">
+        <div class="product-next__head">
+          <div>
+            <div class="eyebrow">Другие сценарии</div>
+            <h2 class="h3" id="next-title">Один поток данных – другие ответы</h2>
+          </div>
+          <a class="link-arrow" href="../pricing.html">Сравнить тарифы
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="product-next__grid">
+          <a class="product-next__card" href="marketing-analytics.html">
+            <span>02 · Маркетинг</span>
+            <strong>Маркетинговая аналитика
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </strong>
+            <p>Откуда приходят деньги: каналы, атрибуция, CAC и LTV в одной таблице.</p>
+          </a>
+          <a class="product-next__card" href="alerts.html">
+            <span>03 · Контроль</span>
+            <strong>Алерты и аномалии
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </strong>
+            <p>Правила и пороги, которые замечают провал раньше утреннего отчёта.</p>
+          </a>
+          <a class="product-next__card" href="dashboards.html">
+            <span>04 · Команда</span>
+            <strong>Дашборды и отчёты
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </strong>
+            <p>Готовые экраны под роль и рассылка с ключевыми цифрами по расписанию.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA + ФОРМА ============ -->
+    <section class="cta-dark dark-surface" id="lead" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-dark__grid">
+          <div class="cta-dark__copy reveal">
+            <div class="eyebrow eyebrow--light">Остались вопросы?</div>
+            <h2 class="h2" id="cta-title">Покажем вашу воронку на демо</h2>
+            <p class="cta-dark__lead">Разберём, где теряется выручка в вашем продукте, и соберём первый отчёт по шагам. 30 минут онлайн, без презентаций и обязательств.</p>
+            <ul class="cta-dark__list">
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>30 минут онлайн, без презентаций и обязательств</li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Соберём воронку на ваших событиях и покажем узкое место</li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>14 дней бесплатно на любом плане, карта не нужна</li>
+            </ul>
+            <div class="cta-dark__contact">
+              <span>Или напишите на</span>
+              <span class="mono">hello@potok.example</span>
+              <span>– адрес вымышленный, как и весь сервис.</span>
+            </div>
+          </div>
+
+          <div class="lead-card reveal" style="--reveal-delay:80ms">
+            <div class="lead-card__head">
+              <div>
+                <h3>Запросить демо</h3>
+                <p>Покажем «Поток» на ваших сценариях – 30 минут, без презентаций.</p>
+              </div>
+              <span class="tag tag--accent"><i></i>Демо-режим</span>
+            </div>
+            <div class="lead-card__plan">
+              <span>Тариф на старте</span>
+              <strong data-lead-plan>Подберём на демо · 14 дней бесплатно</strong>
+            </div>
+            <form class="lead-form" data-lead-form data-success="lead-success" novalidate>
+              <input type="hidden" name="plan" value="Подберём на демо" data-lead-plan-input>
+              <div class="lead-form__row">
+                <div class="field">
+                  <label class="field__label" for="lead-name">Как вас зовут</label>
+                  <input class="input" id="lead-name" name="name" type="text" autocomplete="name" placeholder="Иван" data-validate="name" required>
+                  <span class="field__error" aria-live="polite">Напишите, как к вам обращаться</span>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="lead-email">Рабочая почта</label>
+                  <input class="input" id="lead-email" name="email" type="email" autocomplete="email" placeholder="ivan@company.ru" data-validate="email" required>
+                  <span class="field__error" aria-live="polite">Проверьте адрес почты – похоже, в нём опечатка</span>
+                </div>
+              </div>
+              <div class="lead-form__row">
+                <div class="field">
+                  <label class="field__label" for="lead-site">Сайт или приложение <span>необязательно</span></label>
+                  <input class="input" id="lead-site" name="site" type="text" inputmode="url" autocomplete="url" placeholder="company.ru">
+                </div>
+                <div class="field">
+                  <label class="field__label" for="lead-volume">Событий в месяц</label>
+                  <select class="select" id="lead-volume" name="volume">
+                    <option>До 100 тысяч</option>
+                    <option selected>100 тысяч – 1 млн</option>
+                    <option>1–5 млн</option>
+                    <option>Больше 5 млн</option>
+                    <option>Пока не знаю</option>
+                  </select>
+                </div>
+              </div>
+              <label class="check">
+                <input type="checkbox" name="consent">
+                <span>Согласен на обработку данных – только в рамках этого демо. Данные никуда не отправляются и не сохраняются.</span>
+              </label>
+              <p class="lead-form__consent-error" role="alert">Нужно отметить согласие – без него не получится показать, как работает проверка формы</p>
+              <button class="btn btn--primary btn--lg btn--block" type="submit">Запросить демо
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="lead-form__fine">Это демо-концепт: форма не отправляет и не сохраняет данные.</p>
+            </form>
+            <div class="lead-success" id="lead-success" data-lead-success hidden>
+              <span class="lead-success__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <h3 tabindex="-1">Заявка принята – но только в демо</h3>
+              <p>В настоящем «Потоке» здесь бы ушло письмо менеджеру. На этом сайте данные никуда не отправлены и не сохранены: форма работает в демо-режиме.</p>
+              <button class="btn btn--secondary" type="button" data-lead-reset>Заполнить ещё раз</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="../index.html" aria-label="Поток – на главную">
+            <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="9" fill="#C9F26B"/>
+              <path d="M5 10.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#0B0F17" stroke-width="2" stroke-linecap="round"/>
+              <path d="M5 16c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#0B0F17" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+              <path d="M5 21.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#2E4BFF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Поток</span>
+          </a>
+          <p>«Поток» – аналитика, которая отвечает на вопросы о продукте и выручке. Этот сайт – учебный демо-концепт: продукт, цифры и истории вымышлены.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Продукт</h2>
+          <ul class="footer__list">
+            <li><a href="product-analytics.html" aria-current="page">Продуктовая аналитика</a></li>
+            <li><a href="marketing-analytics.html">Маркетинговая аналитика</a></li>
+            <li><a href="alerts.html">Алерты и аномалии</a></li>
+            <li><a href="dashboards.html">Дашборды и отчёты</a></li>
+            <li><a href="../pricing.html">Тарифы</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Демо-проект</h2>
+          <ul class="footer__list">
+            <li><a href="../ui-kit.html">UI-кит</a></li>
+            <li><a href="../index.html#features">Возможности</a></li>
+            <li><a href="../index.html#how">Как это работает</a></li>
+            <li><a href="../index.html#faq">Частые вопросы</a></li>
+            <li><a href="../index.html#lead">Запросить демо</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__legal">© <span data-year>2026</span> «Поток». Демо-концепт для портфолио: не является публичной офертой, не оказывает услуг и не собирает данные. Формы работают в демо-режиме, совпадения с реальными компаниями случайны.</p>
+        <a class="footer__top-link" href="#top">Наверх
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M8 13V3.5M4.5 7L8 3.5 11.5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

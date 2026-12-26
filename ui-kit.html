@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>UI-кит – Поток · демо-концепт</title>
+  <meta name="description" content="UI-кит демо-концепта «Поток»: палитра, типографика, кнопки, поля, метки, элементы данных и правила дизайна вымышленного сервиса аналитики.">
+  <meta name="theme-color" content="#F6F7F9">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/onest-cyrillic-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/onest-cyrillic-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/pricing.css">
+  <link rel="stylesheet" href="assets/css/product.css">
+  <link rel="stylesheet" href="assets/css/ui-kit.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/ui-kit.js" defer></script>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="demo-bar" role="note">
+    <div class="demo-bar__inner">
+      <span class="demo-bar__dot" aria-hidden="true"></span>
+      <span><strong>Демо-концепт.</strong> «Поток» – вымышленный сервис, а цифры, кейсы и тарифы придуманы для портфолио. Форма ничего не отправляет.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="brand" href="index.html" aria-label="Поток – на главную">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#0B0F17"/>
+            <path d="M5 10.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M5 16c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+            <path d="M5 21.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#C9F26B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>Поток</span>
+          <span class="brand__tag">demo</span>
+        </a>
+
+        <ul class="nav__menu" id="site-menu">
+          <li class="nav__item has-dropdown">
+            <button class="nav__link nav__drop-btn" type="button" aria-expanded="false" aria-controls="product-menu">
+              Продукт
+              <svg class="nav__chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="dropdown" id="product-menu">
+              <a class="dropdown__item" href="product/product-analytics.html">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16l-6 7.5V19l-4 1.5v-8L4 5z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div><strong>Продуктовая аналитика</strong><span>Воронки, когорты и путь пользователя</span></div>
+              </a>
+              <a class="dropdown__item" href="product/marketing-analytics.html">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10v4l3 .6V9.4L4 10zM7 9.4l10-4.4v14l-10-4.4M17.5 9.5a3.5 3.5 0 010 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div><strong>Маркетинговая аналитика</strong><span>Каналы, атрибуция, CAC и LTV</span></div>
+              </a>
+              <a class="dropdown__item" href="product/alerts.html">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 13h4l2.5-7 4 12 2.5-5H21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div><strong>Алерты и аномалии</strong><span>Правила, пороги и уведомления без шума</span></div>
+              </a>
+              <a class="dropdown__item" href="product/dashboards.html">
+                <span class="dropdown__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="3.5" width="7" height="4.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="11" width="7" height="9.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.7"/></svg></span>
+                <div><strong>Дашборды и отчёты</strong><span>Шаблоны под роль и рассылки по расписанию</span></div>
+              </a>
+            </div>
+          </li>
+          <li class="nav__item"><a class="nav__link" href="index.html#how">Как это работает</a></li>
+          <li class="nav__item"><a class="nav__link" href="pricing.html">Тарифы</a></li>
+          <li class="nav__item"><a class="nav__link" href="ui-kit.html" aria-current="page">UI-кит</a></li>
+          <li class="nav__menu-cta">
+            <a class="btn btn--primary" href="index.html#lead">Запросить демо</a>
+            <a class="btn btn--secondary" href="index.html">На главную</a>
+            <p>Ответим в течение рабочего дня. Это демо – заявка никуда не уходит.</p>
+          </li>
+        </ul>
+
+        <div class="nav__right">
+          <a class="btn btn--primary" href="index.html#lead">Запросить демо</a>
+        </div>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu">
+          <span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ ГЕРОЙ ============ -->
+    <section class="uk-hero" aria-labelledby="uk-title">
+      <div class="container">
+        <nav class="crumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a><i aria-hidden="true">/</i><span aria-current="page">UI-кит</span>
+        </nav>
+
+        <div class="uk-hero__grid">
+          <div>
+            <span class="p-tag"><i></i>UI-кит · демо-концепт</span>
+            <h1 class="uk-hero__title" id="uk-title">Чистый лист и <span class="accent">синие чернила</span> данных</h1>
+            <p class="uk-hero__lead">Дизайн-система вымышленного «Потока»: спокойный светлый фон, один ультрамариновый акцент, крупная типографика и интерфейсные элементы сервиса вместо стоковых картинок. Здесь собрано всё, из чего состоит сайт.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="#colors">Смотреть палитру</a>
+              <a class="btn btn--secondary" href="index.html">На главную</a>
+            </div>
+          </div>
+
+          <div class="uk-spec" aria-label="Коротко о дизайн-системе">
+            <div class="uk-spec__top">
+              <strong>Поток / дизайн-система</strong>
+              <span>v1.0 · demo</span>
+            </div>
+            <div class="uk-spec__type">
+              <b>Видно, где <em>теряются</em> деньги</b>
+              <span>Onest 400–800 · IBM Plex Mono 400–500</span>
+            </div>
+            <div class="uk-spec__rows">
+              <div class="uk-spec__row"><span>Акцент</span><strong>#2E4BFF · ультрамарин</strong></div>
+              <div class="uk-spec__row"><span>Фон и чернила</span><strong>#F6F7F9 / #0B0F17</strong></div>
+              <div class="uk-spec__row"><span>Радиусы и сетка</span><strong>8–30 px · 4 px</strong></div>
+              <div class="uk-spec__row"><span>Движение</span><strong>150–250 мс · ease-out</strong></div>
+            </div>
+            <div class="uk-spec__palette" aria-hidden="true">
+              <i style="background:#F6F7F9"></i><i style="background:#0B0F17"></i><i style="background:#2E4BFF"></i><i style="background:#EDF0FF"></i><i style="background:#C9F26B"></i><i style="background:#0A0E16"></i><i style="background:#F0715A"></i><i style="background:#0E9F6E"></i>
+            </div>
+          </div>
+        </div>
+
+        <nav class="uk-nav" aria-label="Разделы UI-кита">
+          <a href="#colors">01 Цвет</a>
+          <a href="#type">02 Типографика</a>
+          <a href="#buttons">03 Кнопки</a>
+          <a href="#forms">04 Поля и сегменты</a>
+          <a href="#badges">05 Метки</a>
+          <a href="#data">06 Данные</a>
+          <a href="#cards">07 Карточки и токены</a>
+          <a href="#rules">08 Правила</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ 01 ЦВЕТ ============ -->
+    <section class="uk-section uk-section--white" id="colors" aria-labelledby="colors-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">01 · Цвет</div>
+            <h2 id="colors-title">Палитра: много воздуха, один акцент</h2>
+          </div>
+          <p>Ультрамарин работает только там, где нужно действие или вывод: кнопки, ссылки, графики, узкие места. На тёмных секциях его сменяет лайм. Нажмите на карточку, чтобы скопировать HEX.</p>
+        </div>
+
+        <div class="uk-swatches">
+          <button class="uk-swatch" type="button" data-copy="#F6F7F9" data-copy-name="Фон страницы">
+            <span class="uk-swatch__chip" style="--c:#F6F7F9"></span>
+            <strong>Фон страницы</strong><code>#F6F7F9</code><span>Базовый фон и «бумага» под карточками</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#FFFFFF" data-copy-name="Поверхность">
+            <span class="uk-swatch__chip" style="--c:#FFFFFF"></span>
+            <strong>Поверхность</strong><code>#FFFFFF</code><span>Карточки, поля, всплывающие панели</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#0B0F17" data-copy-name="Чернила">
+            <span class="uk-swatch__chip" style="--c:#0B0F17"></span>
+            <strong>Чернила</strong><code>#0B0F17</code><span>Заголовки, цифры, плашка «Демо-концепт»</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#5F6978" data-copy-name="Вторичный текст">
+            <span class="uk-swatch__chip" style="--c:#5F6978"></span>
+            <strong>Вторичный текст</strong><code>#5F6978</code><span>Пояснения и подписи – не светлее этого</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#E3E7ED" data-copy-name="Линия">
+            <span class="uk-swatch__chip" style="--c:#E3E7ED"></span>
+            <strong>Линия</strong><code>#E3E7ED</code><span>Разделители, рамки карточек и таблиц</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#2E4BFF" data-copy-name="Акцент">
+            <span class="uk-swatch__chip" style="--c:#2E4BFF"></span>
+            <strong>Акцент · ультрамарин</strong><code>#2E4BFF</code><span>Главные кнопки, ссылки, линии графиков</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#EDF0FF" data-copy-name="Мягкий акцент">
+            <span class="uk-swatch__chip" style="--c:#EDF0FF"></span>
+            <strong>Мягкий акцент</strong><code>#EDF0FF</code><span>Подсветка выбранного, иконки, инсайты</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#0A0E16" data-copy-name="Тёмная секция">
+            <span class="uk-swatch__chip" style="--c:#0A0E16"></span>
+            <strong>Тёмная секция</strong><code>#0A0E16</code><span>Проблема, CTA и тёмные панели</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#C9F26B" data-copy-name="Лайм">
+            <span class="uk-swatch__chip" style="--c:#C9F26B"></span>
+            <strong>Лайм</strong><code>#C9F26B</code><span>Акцент только на тёмном: галочки, кнопки</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#0E9F6E" data-copy-name="Зелёный">
+            <span class="uk-swatch__chip" style="--c:#0E9F6E"></span>
+            <strong>Зелёный</strong><code>#0E9F6E</code><span>Рост, успех, положительные дельты</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#B86E00" data-copy-name="Янтарный">
+            <span class="uk-swatch__chip" style="--c:#B86E00"></span>
+            <strong>Янтарный</strong><code>#B86E00</code><span>Внимание и предупреждения</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#D83A41" data-copy-name="Красный">
+            <span class="uk-swatch__chip" style="--c:#D83A41"></span>
+            <strong>Красный</strong><code>#D83A41</code><span>Ошибки формы и падение метрик</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#F0715A" data-copy-name="Коралл">
+            <span class="uk-swatch__chip" style="--c:#F0715A"></span>
+            <strong>Коралл</strong><code>#F0715A</code><span>Узкие места воронки и алерты</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#7B61FF" data-copy-name="Фиолетовый">
+            <span class="uk-swatch__chip" style="--c:#7B61FF"></span>
+            <strong>Фиолетовый</strong><code>#7B61FF</code><span>Дополнительный цвет каналов</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#0E9A8A" data-copy-name="Бирюзовый">
+            <span class="uk-swatch__chip" style="--c:#0E9A8A"></span>
+            <strong>Бирюзовый</strong><code>#0E9A8A</code><span>Дополнительный цвет каналов</span>
+          </button>
+          <button class="uk-swatch" type="button" data-copy="#273040" data-copy-name="Графит второй">
+            <span class="uk-swatch__chip" style="--c:#273040"></span>
+            <strong>Графит второй</strong><code>#273040</code><span>Основной текст в длинных абзацах</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 ТИПОГРАФИКА ============ -->
+    <section class="uk-section" id="type" aria-labelledby="type-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">02 · Типографика</div>
+            <h2 id="type-title">Onest для смысла, IBM Plex Mono для цифр</h2>
+          </div>
+          <p>Onest – крупный и плотный в заголовках, спокойный в тексте. Моноширинный шрифт отвечает за метки, код и табличные числа: цифры не «прыгают» при обновлении.</p>
+        </div>
+
+        <div class="uk-type">
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Display / H1</strong><span>Onest 700 · 44–74 px · 0.98<br>tracking −4.8%</span></div>
+            <div class="uk-type__sample is-display">Видно, где вы <span class="accent">теряете</span> деньги</div>
+          </div>
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Заголовок секции / H2</strong><span>Onest 700 · 36–54 px · 1.04<br>tracking −4%</span></div>
+            <div class="uk-type__sample is-h2">Один поток данных – четыре ответа</div>
+          </div>
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Заголовок карточки / H3</strong><span>Onest 600–700 · 19–28 px · 1.15</span></div>
+            <div class="uk-type__sample is-h3">Воронки, которые показывают обрыв</div>
+          </div>
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Лид</strong><span>Onest 400 · 17–19 px · 1.56<br>цвет #5F6978</span></div>
+            <div class="uk-type__sample is-lead">«Поток» собирает события из сайта, приложения и платежей, строит воронки и когорты – и показывает, на каком шаге уходит выручка.</div>
+          </div>
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Основной текст</strong><span>Onest 400 · 15–16 px · 1.6<br>цвет #273040</span></div>
+            <div class="uk-type__sample is-body">Назовите шаги и события, добавьте фильтры по устройствам, тарифам и каналам. Сервис сам подскажет, где обрыв и сколько денег он забирает.</div>
+          </div>
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Подпись</strong><span>Onest 400 · 12.5 px · 1.5</span></div>
+            <div class="uk-type__sample is-small">Цены и условия демонстрационные: придуманы для концепта и не являются офертой.</div>
+          </div>
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Метка / надзаголовок</strong><span>IBM Plex Mono 500 · 10.5 px<br>uppercase · tracking 8%</span></div>
+            <div class="uk-type__sample is-mono">ВОЗМОЖНОСТИ · checkout_paid · hpanel-overview · 2 сек</div>
+          </div>
+          <div class="uk-type__row">
+            <div class="uk-type__meta"><strong>Цифры и табличные данные</strong><span>Onest 700 · tabular-nums<br>IBM Plex Mono 500 для таблиц</span></div>
+            <div class="uk-type__sample is-num">7 420 128 ₽&nbsp;&nbsp;<span class="accent">+12,4%</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 КНОПКИ ============ -->
+    <section class="uk-section uk-section--white" id="buttons" aria-labelledby="buttons-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">03 · Кнопки</div>
+            <h2 id="buttons-title">Одно главное действие на экран</h2>
+          </div>
+          <p>Синяя кнопка – только для главного шага. Всё остальное – белые, призрачные или тёмные кнопки. Высота 44 px, радиус 12 px, подъём на 1 px при наведении.</p>
+        </div>
+
+        <div class="uk-panel">
+          <div class="uk-cap">Основные варианты</div>
+          <div class="uk-btns">
+            <button class="btn btn--primary" type="button">Запросить демо
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="btn btn--secondary" type="button">Посмотреть тарифы</button>
+            <button class="btn btn--ghost" type="button">Назад</button>
+            <button class="btn btn--dark" type="button">Скачать отчёт</button>
+          </div>
+
+          <div class="uk-cap" style="margin-top:22px">Размеры</div>
+          <div class="uk-btns">
+            <button class="btn btn--primary btn--lg" type="button">Большая · 52 px</button>
+            <button class="btn btn--primary" type="button">Обычная · 44 px</button>
+            <button class="btn btn--primary btn--sm" type="button">Малая · 36 px</button>
+          </div>
+
+          <div class="uk-cap" style="margin-top:22px">Состояния и ссылки</div>
+          <div class="uk-btns">
+            <button class="btn btn--primary is-loading" type="button" aria-busy="true">Отправляем</button>
+            <button class="btn btn--secondary" type="button" disabled>Недоступно</button>
+            <a class="link-arrow" href="pricing.html">Сравнить тарифы
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="uk-dark-panel" style="margin-top:14px">
+          <div class="uk-cap">На тёмной поверхности</div>
+          <div class="uk-btns">
+            <button class="btn btn--lime" type="button">Запросить демо
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="btn btn--ghost-light" type="button">Посмотреть тарифы</button>
+            <a class="link-arrow" href="index.html#lead" style="color:var(--lime)">Задать вопрос
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M9 4.5L12.5 8 9 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <p class="uk-dark-note">На тёмном фоне главной кнопкой становится лайм, а ультрамарин остаётся для свечения и графиков.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 ПОЛЯ, СЕГМЕНТЫ, ПОЛЗУНОК ============ -->
+    <section class="uk-section" id="forms" aria-labelledby="forms-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">04 · Поля и переключатели</div>
+            <h2 id="forms-title">Формы, которые не спорят с человеком</h2>
+          </div>
+          <p>Подпись всегда сверху, ошибка – под полем и словами, а не только красной рамкой. Сегменты переключают один параметр, ползунок показывает объём.</p>
+        </div>
+
+        <div class="uk-cols">
+          <div class="uk-panel">
+            <div class="uk-cap">Поля формы</div>
+            <div class="uk-form-grid">
+              <div class="uk-form-grid__2">
+                <div class="field">
+                  <label class="field__label" for="uk-name">Как вас зовут</label>
+                  <input class="input" id="uk-name" type="text" placeholder="Иван" autocomplete="off">
+                </div>
+                <div class="field is-error">
+                  <label class="field__label" for="uk-email">Рабочая почта</label>
+                  <input class="input" id="uk-email" type="email" value="ivan@company" aria-invalid="true" autocomplete="off">
+                  <span class="field__error" style="display:block">Проверьте адрес почты – похоже, в нём опечатка</span>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="uk-select">Событий в месяц <span>демо-список</span></label>
+                <select class="select" id="uk-select">
+                  <option>До 100 тысяч</option>
+                  <option selected>100 тысяч – 1 млн</option>
+                  <option>1–5 млн</option>
+                  <option>Больше 5 млн</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="uk-textarea">Задача <span>необязательно</span></label>
+                <textarea class="textarea" id="uk-textarea" rows="3" placeholder="Что хотите понять в продукте?"></textarea>
+              </div>
+              <label class="check">
+                <input type="checkbox" checked>
+                <span>Согласен на обработку данных – только в рамках этого демо</span>
+              </label>
+              <div class="actions">
+                <button class="btn btn--primary" type="button">Запросить демо</button>
+                <button class="btn btn--secondary" type="button">Очистить</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="uk-stack">
+            <div class="uk-panel">
+              <div class="uk-cap">Сегменты · переключают один параметр</div>
+              <div class="uk-seg-demo">
+                <div class="seg" role="group" aria-label="Пример сегментов" data-uk-seg>
+                  <button type="button" class="is-active" aria-pressed="true" data-out="<strong>Обзор</strong> – выручка, активные пользователи и средний чек на одном экране.">Обзор</button>
+                  <button type="button" aria-pressed="false" data-out="<strong>Воронка</strong> – пять шагов от визита до оплаты и узкое место на шаге «Тариф».">Воронка</button>
+                  <button type="button" aria-pressed="false" data-out="<strong>Каналы</strong> – доля выручки, ROMI и CAC по каждому источнику.">Каналы</button>
+                </div>
+                <div class="uk-seg-demo__out" data-uk-seg-out aria-live="polite"><strong>Обзор</strong> – выручка, активные пользователи и средний чек на одном экране.</div>
+              </div>
+            </div>
+
+            <div class="uk-panel">
+              <div class="uk-cap">Ползунок объёма · как в калькуляторе тарифов</div>
+              <div class="uk-range-demo">
+                <div class="uk-range-demo__top">
+                  <label class="field__label" for="uk-range">Событий в месяц, тыс.</label>
+                  <span class="uk-range-demo__val" data-uk-range-out>300</span>
+                </div>
+                <input class="range" id="uk-range" type="range" min="50" max="3000" step="50" value="300" data-uk-range aria-label="Событий в месяц, тысяч" style="--fill:8.5%">
+                <p class="uk-range-demo__hint" data-uk-range-note aria-live="polite">Объём: <strong>300 тыс.</strong> событий в месяц – до 1 млн, подойдёт «Команда».</p>
+              </div>
+            </div>
+
+            <div class="uk-panel">
+              <div class="uk-cap">Правила полей</div>
+              <ul class="p-list">
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M8 3v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" transform="rotate(45 8 8)"/></svg><span><strong>Ошибка – словами.</strong> Рамка и текст под полем, фокус возвращается к первому неверному полю.</span></li>
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5.6" stroke="currentColor" stroke-width="1.7"/><path d="M8 5v3.4l2 1.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span><strong>Проверка на лету.</strong> Подсвечиваем после ввода или потери фокуса, а не сразу при загрузке.</span></li>
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2.5" y="5" width="11" height="7" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M5 5V4a3 3 0 016 0v1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span><strong>Демо – честно.</strong> В концепте форма не отправляет данные и говорит об этом до нажатия.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 МЕТКИ И БЕЙДЖИ ============ -->
+    <section class="uk-section uk-section--white" id="badges" aria-labelledby="badges-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">05 · Метки и бейджи</div>
+            <h2 id="badges-title">Короткие подписи вместо лишних слов</h2>
+          </div>
+          <p>Бейджи показывают изменение метрики, теги – статус или режим. Моноширинный шрифт и точка-маркер помогают отличить служебную подпись от текста.</p>
+        </div>
+
+        <div class="uk-panel">
+          <div class="uk-cap">Бейджи изменений</div>
+          <div class="uk-tags">
+            <span class="badge badge--green">+12,4%</span>
+            <span class="badge badge--red">−18%</span>
+            <span class="badge badge--amber">Проверить</span>
+            <span class="badge badge--accent"><i></i>Рекомендуем</span>
+            <span class="badge badge--neutral">30 дней</span>
+          </div>
+
+          <div class="uk-cap" style="margin-top:22px">Теги</div>
+          <div class="uk-tags">
+            <span class="tag tag--accent"><i></i>Демо-режим</span>
+            <span class="tag"><i></i>Вымышленный продукт</span>
+            <span class="p-tag" style="margin-bottom:0"><i></i>Продуктовая аналитика</span>
+          </div>
+
+          <div class="uk-cap" style="margin-top:22px">Бейдж на тёмном</div>
+          <div class="uk-dark-panel">
+            <div class="uk-tags">
+              <span class="tag tag--lime"><i></i>Демо-концепт</span>
+              <span class="tag tag--dark"><i></i>alerts · Telegram</span>
+              <span class="badge badge--green">+23% выручки</span>
+              <span class="badge badge--red">−38% оттока</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 ДАННЫЕ ============ -->
+    <section class="uk-section" id="data" aria-labelledby="data-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">06 · Данные и интерфейс</div>
+            <h2 id="data-title">Самые красивые картинки – это интерфейс</h2>
+          </div>
+          <p>Вместо стоковых фото – настоящие элементы продукта: KPI-плитки, график, воронка, тепловая карта когорт, иконки интеграций. Все цифры вымышлены.</p>
+        </div>
+
+        <div class="uk-data">
+          <article class="ui-card">
+            <div class="ui-card__head">
+              <span class="ui-card__title">KPI-плитки и график</span>
+              <span class="ui-card__sub">30 дней · демо</span>
+            </div>
+            <div class="ui-card__body">
+              <div class="uk-kpis">
+                <div class="uk-kpi"><span>Выручка</span><strong>7,42 млн ₽</strong><em>↗ +12,4%</em></div>
+                <div class="uk-kpi"><span>Активные</span><strong>4 860</strong><em>↗ +9,0%</em></div>
+                <div class="uk-kpi"><span>Конверсия в оплату</span><strong>3,61%</strong><em>↗ +0,4 п.п.</em></div>
+                <div class="uk-kpi"><span>Отток</span><strong>2,1%</strong><em class="is-down">↘ −0,3 п.п.</em></div>
+              </div>
+              <div class="uk-chart" style="margin-top:12px">
+                <div class="uk-chart__head"><strong>Активные пользователи</strong><span>по дням</span></div>
+                <svg viewBox="0 0 520 150" role="img" aria-label="Пример графика активных пользователей: рост с 3 420 до 4 860">
+                  <defs>
+                    <linearGradient id="ukArea" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#2E4BFF" stop-opacity=".22"/>
+                      <stop offset="1" stop-color="#2E4BFF" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <g class="chart-svg" style="display:inline">
+                    <line class="grid-line" x1="34" y1="18" x2="512" y2="18"/>
+                    <line class="grid-line" x1="34" y1="50" x2="512" y2="50"/>
+                    <line class="grid-line" x1="34" y1="82" x2="512" y2="82"/>
+                    <line class="grid-line" x1="34" y1="114" x2="512" y2="114"/>
+                    <line class="grid-line" x1="34" y1="138" x2="512" y2="138"/>
+                    <text x="10" y="21">6 тыс.</text>
+                    <text x="10" y="53">4,5</text>
+                    <text x="10" y="85">3</text>
+                    <text x="10" y="117">1,5</text>
+                    <text x="10" y="141">0</text>
+                    <text x="40" y="149">30 дней назад</text>
+                    <text x="506" y="149" text-anchor="end">сегодня</text>
+                    <path class="line-prev" d="M40 126 C72 120, 90 114, 114 116 S152 120, 178 110 S220 96, 246 100 S288 88, 314 80 S354 68, 380 72 S422 60, 448 54 S484 46, 506 42"/>
+                    <path class="area" d="M40 118 C70 112, 86 104, 110 108 S150 116, 176 102 S218 84, 244 90 S286 76, 312 66 S352 54, 378 58 S420 44, 446 36 S482 28, 506 22 L506 138 L40 138 Z" fill="url(#ukArea)"/>
+                    <path class="line" d="M40 118 C70 112, 86 104, 110 108 S150 116, 176 102 S218 84, 244 90 S286 76, 312 66 S352 54, 378 58 S420 44, 446 36 S482 28, 506 22"/>
+                    <circle class="dot" cx="506" cy="22" r="4"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="ui-card">
+            <div class="ui-card__head">
+              <span class="ui-card__title">Воронка и узкое место</span>
+              <span class="ui-card__sub">оплата · 30 дней</span>
+            </div>
+            <div class="ui-card__body">
+              <div class="mini-list">
+                <div><div class="mini-row"><span class="mini-row__name"><i></i>Визит на сайт</span><span class="mini-row__val">41 280</span></div><div class="mini-bar"><span style="--w:100%"></span></div></div>
+                <div><div class="mini-row"><span class="mini-row__name"><i></i>Регистрация</span><span class="mini-row__val">9 860</span></div><div class="mini-bar"><span style="--w:48%"></span></div></div>
+                <div><div class="mini-row"><span class="mini-row__name"><i></i>Пробный период</span><span class="mini-row__val">4 210</span></div><div class="mini-bar"><span style="--w:32%"></span></div></div>
+                <div><div class="mini-row"><span class="mini-row__name"><i></i>Выбор тарифа</span><span class="mini-row__val">1 380</span></div><div class="mini-bar mini-bar--amber"><span style="--w:24%"></span></div></div>
+                <div><div class="mini-row"><span class="mini-row__name"><i></i>Оплата</span><span class="mini-row__val">1 012</span></div><div class="mini-bar mini-bar--teal"><span style="--w:20%"></span></div></div>
+              </div>
+              <div class="mkt-insight" style="margin-top:14px">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2l6 11H2L8 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 6.4v3M8 11.4v.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <span><strong>67% потерь</strong> – на шаге «Выбор тарифа». На мобильных конверсия ниже на 2,1 п.п.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="ui-card">
+            <div class="ui-card__head">
+              <span class="ui-card__title">Когорты · тепловая карта</span>
+              <span class="ui-card__sub">удержание по неделям, %</span>
+            </div>
+            <div class="ui-card__body">
+              <div class="heat-grid">
+                <span></span><span class="heat-head">0</span><span class="heat-head">1</span><span class="heat-head">2</span><span class="heat-head">3</span><span class="heat-head">4</span><span class="heat-head">5</span><span class="heat-head">6</span>
+                <span class="heat-label">Авг</span>
+                <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.56)">50</span><span class="heat-cell" style="background:rgba(46,75,255,.48)">43</span><span class="heat-cell" style="background:rgba(46,75,255,.43)">39</span><span class="heat-cell" style="background:rgba(46,75,255,.4)">36</span><span class="heat-cell" style="background:rgba(46,75,255,.38)">34</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+                <span class="heat-label">Сен</span>
+                <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.63)">58</span><span class="heat-cell" style="background:rgba(46,75,255,.53)">48</span><span class="heat-cell" style="background:rgba(46,75,255,.47)">42</span><span class="heat-cell" style="background:rgba(46,75,255,.43)">39</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+                <span class="heat-label">Окт</span>
+                <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.66)">61</span><span class="heat-cell" style="background:rgba(46,75,255,.57)">52</span><span class="heat-cell" style="background:rgba(46,75,255,.52)">47</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+                <span class="heat-label">Ноя</span>
+                <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.7)">64</span><span class="heat-cell" style="background:rgba(46,75,255,.6)">55</span><span class="heat-cell" style="background:rgba(46,75,255,.54)">49</span><span class="heat-cell" style="background:rgba(46,75,255,.48)">44</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+                <span class="heat-label">Дек</span>
+                <span class="heat-cell is-dark" style="background:rgba(46,75,255,.96)">100</span><span class="heat-cell" style="background:rgba(46,75,255,.74)">67</span><span class="heat-cell" style="background:rgba(46,75,255,.63)">58</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span><span class="heat-cell" style="background:#EEF1F5;color:#8B94A3">–</span>
+              </div>
+              <div class="cohort-legend">
+                <span>Чем темнее синий – тем выше возврат</span>
+                <span class="cohort-scale">0 <i style="background:rgba(46,75,255,.25)"></i><i style="background:rgba(46,75,255,.55)"></i><i style="background:rgba(46,75,255,.85)"></i> 100</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="ui-card">
+            <div class="ui-card__head">
+              <span class="ui-card__title">Интеграции и фильтры</span>
+              <span class="ui-card__sub">15 сервисов · демо</span>
+            </div>
+            <div class="ui-card__body">
+              <div class="uk-int-row">
+                <div class="int-item"><span class="int-icon int-icon--product">JS</span><div><strong>Веб-SDK</strong><span>Клики, просмотры, заказы</span></div></div>
+                <div class="int-item"><span class="int-icon int-icon--marketing">ЯД</span><div><strong>Яндекс Директ</strong><span>Расходы и клики</span></div></div>
+                <div class="int-item"><span class="int-icon int-icon--pay">ЮК</span><div><strong>ЮKassa</strong><span>Платежи и возвраты</span></div></div>
+                <div class="int-item"><span class="int-icon int-icon--support">TG</span><div><strong>Telegram</strong><span>Алерты и отчёты в чат</span></div></div>
+              </div>
+              <div class="uk-chips" role="group" aria-label="Пример фильтров интеграций">
+                <button class="int-chip is-active" type="button" aria-pressed="true">Все <span>15</span></button>
+                <button class="int-chip" type="button" aria-pressed="false">Продукт <span>4</span></button>
+                <button class="int-chip" type="button" aria-pressed="false">Маркетинг <span>4</span></button>
+                <button class="int-chip" type="button" aria-pressed="false">Платежи <span>2</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 КАРТОЧКИ И ТОКЕНЫ ============ -->
+    <section class="uk-section uk-section--white" id="cards" aria-labelledby="cards-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">07 · Карточки и токены</div>
+            <h2 id="cards-title">Радиусы, тени и движение</h2>
+          </div>
+          <p>Карточки – белые или чуть тонированные (#FBFCFD), с тонкой линией и мягкой тенью. Скругления растут вместе с размером блока, анимации короткие и только по делу.</p>
+        </div>
+
+        <div class="uk-tokens">
+          <div class="uk-token-card">
+            <div class="uk-cap">Радиусы</div>
+            <div class="uk-radii" aria-hidden="true">
+              <i style="border-radius:8px"></i>
+              <i style="border-radius:12px"></i>
+              <i style="border-radius:16px"></i>
+              <i style="border-radius:22px"></i>
+              <i style="border-radius:30px"></i>
+            </div>
+            <div class="uk-token-list">
+              <div><span>Кнопки, плашки</span><code>8–12 px</code></div>
+              <div><span>Карточки и поля</span><code>14–22 px</code></div>
+              <div><span>Крупные панели</span><code>24–30 px</code></div>
+            </div>
+          </div>
+
+          <div class="uk-token-card">
+            <div class="uk-cap">Тени</div>
+            <div class="uk-shadows" aria-hidden="true">
+              <i style="box-shadow:0 1px 2px rgba(11,15,23,.06)"></i>
+              <i style="box-shadow:0 6px 18px -8px rgba(11,15,23,.14), 0 1px 3px rgba(11,15,23,.05)"></i>
+              <i style="box-shadow:0 18px 44px -20px rgba(11,15,23,.22), 0 2px 8px rgba(11,15,23,.04)"></i>
+              <i style="box-shadow:0 36px 90px -36px rgba(11,15,23,.32), 0 6px 18px -8px rgba(11,15,23,.08)"></i>
+            </div>
+            <div class="uk-token-list">
+              <div><span>XS / S</span><code>поля, бейджи, рубашка</code></div>
+              <div><span>M</span><code>карточки интерфейса</code></div>
+              <div><span>L</span><code>герой и всплывающие панели</code></div>
+            </div>
+          </div>
+
+          <div class="uk-token-card">
+            <div class="uk-cap">Движение</div>
+            <div class="uk-motion" aria-hidden="true">
+              <div class="uk-motion__bar"><i></i></div>
+              <div class="uk-motion__bar"><i></i></div>
+            </div>
+            <div class="uk-token-list">
+              <div><span>Микро-отклик</span><code>120–160 мс · ease</code></div>
+              <div><span>Появление и табы</span><code>220–280 мс · ease-out</code></div>
+              <div><span>Вход по скроллу</span><code>≈ 500 мс · с задержкой 70–80 мс</code></div>
+            </div>
+            <p class="uk-range-demo__hint" style="margin-top:12px">При <code>prefers-reduced-motion</code> анимации выключаются – блоки просто видны.</p>
+          </div>
+        </div>
+
+        <div class="uk-panel" style="margin-top:14px">
+          <div class="uk-cap">Пример карточки интерфейса</div>
+          <article class="ui-card" style="max-width:560px">
+            <div class="ui-card__head">
+              <span class="ui-card__title">Удержание по неделям</span>
+              <span class="ui-card__sub">5 когорт · ноябрь</span>
+            </div>
+            <div class="ui-card__body">
+              <div class="uk-btns">
+                <span class="badge badge--green">+6,4 п.п. ко 2-й неделе</span>
+                <span class="badge badge--neutral">когорта ноября</span>
+                <span class="tag tag--accent"><i></i>Инсайт</span>
+              </div>
+              <p class="uk-range-demo__hint" style="margin-top:12px">Пользователи, которые на второй неделе вернулись к отчёту, остаются в продукте в 2,4 раза чаще. Карточка – белая поверхность, радиус 20 px, тень M.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 ПРАВИЛА ============ -->
+    <section class="uk-section uk-section--dark" id="rules" aria-labelledby="rules-title">
+      <div class="container">
+        <div class="uk-head">
+          <div>
+            <div class="uk-head__num">08 · Правила</div>
+            <h2 id="rules-title">Что делаем и чего избегаем</h2>
+          </div>
+          <p>Короткий свод правил, по которым собран сайт. Он помогает держать стиль при добавлении новых экранов.</p>
+        </div>
+
+        <div class="uk-rules">
+          <div class="uk-rules__col uk-rules__col--yes" style="background:var(--surface);color:var(--ink)">
+            <h3>Делаем</h3>
+            <span>Спокойная основа и ясный акцент</span>
+            <ul>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Один акцент</strong> на экран: синий для действия, лайм – только на тёмном.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Цифры табличные</strong> и с единицами измерения: «14 900 ₽/мес», а не «14900».</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Короткое тире «–»</strong> вместо длинного: в текстах, кнопках и заголовках.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Контраст не ниже 4.5:1</strong> для основного текста; серый #8B94A3 – только для служебных подписей.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Честность демо:</strong> плашка «Демо-концепт», <code>noindex</code> и подпись, что цифры вымышлены.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Фокус видимый:</strong> <code>:focus-visible</code>, skip-link и работа с клавиатуры.</span></li>
+            </ul>
+          </div>
+
+          <div class="uk-rules__col uk-rules__col--no">
+            <h3>Не делаем</h3>
+            <span>Лишний шум и ложные обещания</span>
+            <ul>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Не красим всё в синий</strong> и не добавляем второй акцентный цвет на светлом фоне.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Не ставим стоковые фото</strong> и случайные картинки: только интерфейс, схемы и типографика.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Не используем <code>transition: all</code></strong> и длинные анимации: только конкретные свойства и 150–250 мс.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Не обещаем реальную отправку:</strong> форма в демо ничего не шлёт и не сохраняет.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Не прячем текст в картинки</strong> и не ставим ссылки-пустышки: у каждого элемента есть адрес или честное действие.</span></li>
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Не используем длинное тире</strong> и тяжёлые библиотеки – сайт должен открываться быстро.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ССЫЛКИ ============ -->
+    <section class="uk-foot" aria-labelledby="uk-foot-title">
+      <div class="container">
+        <div class="uk-foot__grid">
+          <div>
+            <h2 id="uk-foot-title">Посмотреть кит в деле</h2>
+            <p>Все компоненты собраны из одних и тех же стилей – откройте продуктовые страницы, тарифы или вернитесь на главную.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn--primary" href="product/product-analytics.html">Продуктовая аналитика</a>
+            <a class="btn btn--secondary" href="product/marketing-analytics.html">Маркетинговая аналитика</a>
+            <a class="btn btn--secondary" href="pricing.html">Тарифы</a>
+            <a class="btn btn--ghost" href="index.html">На главную</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Поток – на главную">
+            <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="9" fill="#C9F26B"/>
+              <path d="M5 10.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#0B0F17" stroke-width="2" stroke-linecap="round"/>
+              <path d="M5 16c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#0B0F17" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+              <path d="M5 21.5c4 0 4-3 8-3s4 3 8 3 4-3 6-3" stroke="#2E4BFF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Поток</span>
+          </a>
+          <p>«Поток» – аналитика, которая отвечает на вопросы о продукте и выручке. Этот сайт – учебный демо-концепт: продукт, цифры и истории вымышлены.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Продукт</h2>
+          <ul class="footer__list">
+            <li><a href="product/product-analytics.html">Продуктовая аналитика</a></li>
+            <li><a href="product/marketing-analytics.html">Маркетинговая аналитика</a></li>
+            <li><a href="product/alerts.html">Алерты и аномалии</a></li>
+            <li><a href="product/dashboards.html">Дашборды и отчёты</a></li>
+            <li><a href="pricing.html">Тарифы</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Демо-проект</h2>
+          <ul class="footer__list">
+            <li><a href="ui-kit.html" aria-current="page">UI-кит</a></li>
+            <li><a href="index.html#features">Возможности</a></li>
+            <li><a href="index.html#how">Как это работает</a></li>
+            <li><a href="index.html#faq">Частые вопросы</a></li>
+            <li><a href="index.html#lead">Запросить демо</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__legal">© <span data-year>2026</span> «Поток». Демо-концепт для портфолио: не является публичной офертой, не оказывает услуг и не собирает данные. Формы работают в демо-режиме, совпадения с реальными компаниями случайны.</p>
+        <a class="footer__top-link" href="#top">Наверх
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" aria-hidden="true"><path d="M8 13V3.5M4.5 7L8 3.5 11.5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="uk-toast" role="status" aria-live="polite" aria-atomic="true"><i aria-hidden="true"></i><span data-uk-toast-text></span></div>
+</body>
+</html>
